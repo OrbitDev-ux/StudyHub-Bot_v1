@@ -10,6 +10,9 @@ import * as warningsCommand from "../commands/warnings";
 import * as kickCommand from "../commands/kick";
 import * as banCommand from "../commands/ban";
 import * as automodCommand from "../commands/automod";
+import * as timeoutCommand from "../commands/timeout";
+import * as serverCopyCommand from "../commands/serverCopy";
+import * as serverTemplateCommand from "../commands/serverTemplate";
 
 const COMMANDS = {
   "setup-server": setupCommand,
@@ -19,6 +22,9 @@ const COMMANDS = {
   kick: kickCommand,
   ban: banCommand,
   automod: automodCommand,
+  timeout: timeoutCommand,
+  "server-copy": serverCopyCommand,
+  "server-template": serverTemplateCommand,
 } as const;
 
 export async function onInteractionCreate(interaction: Interaction) {

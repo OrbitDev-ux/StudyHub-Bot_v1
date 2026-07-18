@@ -7,6 +7,9 @@ import * as warningsCommand from "./commands/warnings";
 import * as kickCommand from "./commands/kick";
 import * as banCommand from "./commands/ban";
 import * as automodCommand from "./commands/automod";
+import * as timeoutCommand from "./commands/timeout";
+import * as serverCopyCommand from "./commands/serverCopy";
+import * as serverTemplateCommand from "./commands/serverTemplate";
 
 const commands = [
   setupCommand.data.toJSON(),
@@ -16,6 +19,9 @@ const commands = [
   kickCommand.data.toJSON(),
   banCommand.data.toJSON(),
   automodCommand.data.toJSON(),
+  timeoutCommand.data.toJSON(),
+  serverCopyCommand.data.toJSON(),
+  serverTemplateCommand.data.toJSON(),
 ];
 
 const token = process.env.DISCORD_TOKEN!;
